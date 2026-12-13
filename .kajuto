@@ -1,0 +1,42 @@
+{
+  "decision" : {
+    "decided_at" : "2026-11-10T06:51:42Z",
+    "reason" : "Decided by you",
+    "retired_before" : false,
+    "review_at" : "2027-02-08T06:51:42Z",
+    "source" : "user",
+    "verdict" : "park"
+  },
+  "git" : {
+    "github_url" : "https:\/\/github.com\/moinsen-dev\/flutter_shader_example",
+    "has_uncommitted_changes" : false,
+    "is_repo" : true
+  },
+  "project_path" : "\/Users\/udi\/work\/moinsen\/opensource\/flutter_shader_example",
+  "pumuckl_version" : 1,
+  "report" : {
+    "accent" : "#D32F2F",
+    "ai_note" : "Dieses Projekt ist ein beeindruckendes Schaufenster für Claude Code Skills – die Shader funktionieren, es braucht nur einen frischen Anstrich.",
+    "ai_suggestion" : "Aktualisiere die Flutter-Abhängigkeiten, führe `flutter pub get` aus und prüfe die App auf einem Gerät.",
+    "effort_to_complete" : 92,
+    "impact" : 35,
+    "overall_gem_score" : 55,
+    "progress" : 95,
+    "re_entry_action" : "Abhängigkeiten updaten und App auf neuester Flutter-Version testen",
+    "re_entry_effort" : "~30 Minuten",
+    "re_entry_why" : "Letzter Commit war ein CI-Fix – seitdem hat sich Flutter weiterentwickelt.",
+    "recency" : 25,
+    "resumption_ease" : 85,
+    "vision" : "Ein festliches Shader-Showcase, das die nahtlose Zusammenarbeit von KI und Flutter demonstriert."
+  },
+  "retired" : true,
+  "scoring" : {
+    "ai_note" : "Dieses Projekt ist ein beeindruckendes Schaufenster für Claude Code Skills – die Shader funktionieren, es braucht nur einen frischen Anstrich.",
+    "ai_suggestion" : "Aktualisiere die Flutter-Abhängigkeiten, führe `flutter pub get` aus und prüfe die App auf einem Gerät.",
+    "effort_to_complete" : 92,
+    "impact" : 35,
+    "overall_gem_score" : 55,
+    "progress" : 95,
+    "recency" : 25
+  }
+}
